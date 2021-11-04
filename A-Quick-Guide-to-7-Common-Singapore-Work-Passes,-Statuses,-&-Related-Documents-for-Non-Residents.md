@@ -11,7 +11,7 @@ While setting up a business is easy and convenient, relocating can be a little c
 1. ## Singapore Employment Pass 
 Entrepreneurs, professionals, and business personnel should be holders of the **[Singapore Employment Pass](https://www.mom.gov.sg/passes-and-permits/employment-pass)** (EP) if they wish to work in the island nation. The EP must be applied by the person’s employer or employment agent representing the applicant. The EP has one to two years of validity and can be renewed as long as the person remains working for the same employer.
 
-2.##  Singapore EntrePass 
+2. ##  Singapore EntrePass 
 R&D-intensive enterprises and technopreneurs should be holders of Singapore EntrePass to set up their business and work. Application for the EntrePass, which has a validity of one year, is usually more complex than that of EP. A proposed business has to meet certain requirements for a candidate to qualify for it.
 
  3. ## Personalised Employment Pass 
